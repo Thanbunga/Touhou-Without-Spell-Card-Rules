@@ -1,0 +1,8 @@
+Touhou Audit Log --------------------------------------------- 
+The configuration file was corrupted, so it was reinitialized.
+Initial startup, initializing the screen in 32-bit mode.
+Working with T&L HAL.
+DirectSound was successfully initialized.
+Unfortunately, no gamepad was found.
+DirectInput was successfully initialized.
+---------------------------------------------------------- 

@@ -1,0 +1,90 @@
+――――――――――――――――――――――――――――――――――――――――――――――――――
+Touhou Community Reliant Automatic Patcher logfile
+Branch: stable
+Version: 2024-02-29
+Current time: Dec 29 2026 6:26:40
+Build time: Feb 29 2024 01:07:25
+Built by: brliron
+Command line: thcrap\thcrap_loader.exe "thpatch-en.js" th06
+
+System Information:
+CPU: 13th Gen Intel(R) Core(TM) i7-13700K
+RAM: 16.55GiB free out of 31.7GiB, 47% used
+OS/Runtime: Windows 11, Build 26300
+Code pages: ANSI=932, OEM=932
+
+Screens:
+Generic PnP Monitor on NVIDIA GeForce RTX 3080: 2560x1440@32 120Hz
+――――――――――――――――――――――――――――――――――――――――――――――――――
+
+[update] Running update 0...
+[update] detect field present. Running detect test...
+[update] Detect test - checking if 'thcrap.dll' exists.
+[update] File don't exist - cancelling the update.
+[update] Update 0 done.
+[update] Running update 1...
+[update] detect field present. Running detect test...
+[update] Detect test - checking if 'config' exists.
+[update] Detect test - checking if 'logs' exists.
+[update] Detect test - checking if 'repos' exists.
+[update] Detect test - checking if 'version-resolve-installed.dat' exists.
+[update] File don't exist - cancelling the update.
+[update] Update 1 done.
+[update] Running update 2...
+[update] detect field present. Running detect test...
+[update] Detect test - checking if 'thcrap_configure.exe' exists.
+[update] File don't exist - cancelling the update.
+[update] Update 2 done.
+Parsing command line...
+Loading run configuration W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\config\thpatch-en.js... found
+Using exe W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\../vpatch.exe
+Command-line parsing finished
+Updates are enabled. Initializing update UI
+(JSON) Resolving versions.js... 
+ + W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/base_tsa/versions.js
+Hashing executable... failed!
+File size lookup... failed!
+Creating UI thread and main window... done.
+Looking for thcrap updates...
+Checking for engine updates...
+Update: using libcurl backend
+
+===
+Exception E06D7363 at 0x76CAD6B4 (Rx16D6B4) (\KERNELBASE.dll)
+
+Description:
+C++ EH type: .?AVsyntax_error@json5pp@@
+
+Registers:
+EIP: 0x76CAD6B4 EFLAGS: 0x00200216
+EAX: 0x0078F090 ECX: 0x00000003 EDX: 0x00000000 EBX: 0x19930520
+ESP: 0x0078F090 EBP: 0x0078F0E8 ESI: 0x0000003C EDI: 0x692ABDE0
+
+Stack trace:
+[06] 0x6CB84DAD (Rx4DAD) (\VCRUNTIME140.dll)
+[05] 0x69277FD2 (Rx17FD2) (\thcrap.dll)
+[04] 0x69276876 (Rx16876) (\thcrap.dll)
+[03] 0x69202119 (Rx12119) (\thcrap_update.dll)
+[02] 0x6920079C (Rx1079C) (\thcrap_update.dll)
+[01] 0x691FAF23 (RxAF23) (\thcrap_update.dll)
+===
+
+http://thcrap.thpatch.net/thcrap_update.js: success
+---------------------------
+An error occured while looking for an update. No update will be done
+
+An automatic update will be attempted on the next run, unless otherwise specified
+---------------------------
+thcrap is up to date.
+Updating patches with global filter (don't download game-specific files)...
+Downloading files.js from https://mirrors.thpatch.net/nmlgc/base_tsa/files.js failed: error:1408F10B:SSL routines:ssl3_get_record:wrong version number (code 35)
+Downloading files.js from https://mirrors.thpatch.net/nmlgc/western_name_order/files.js failed: error:1408F10B:SSL routines:ssl3_get_record:wrong version number (code 35)
+Downloading files.js from https://mirrors.thpatch.net/nmlgc/script_latin/files.js failed: error:1408F10B:SSL routines:ssl3_get_record:wrong version number (code 35)
+Downloading files.js from https://srv.thpatch.net/lang_en/files.js failed: error:1408F10B:SSL routines:ssl3_get_record:wrong version number (code 35)
+Stack update done.
+Starting W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\../vpatch.exe with arguments (null)... done.
+Update requested by wrapper patch
+Updating patches with game-specific filter...
+Stack update done.
+main window closed. Exiting.
+Removing plug-ins...

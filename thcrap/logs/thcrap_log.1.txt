@@ -1,0 +1,362 @@
+――――――――――――――――――――――――――――――――――――――――――――――――――
+Touhou Community Reliant Automatic Patcher logfile
+Branch: stable
+Version: 2024-02-29
+Current time: Dec 29 2026 6:26:42
+Build time: Feb 29 2024 01:07:25
+Built by: brliron
+Command line: "W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\..\vpatch.exe"
+
+System Information:
+CPU: 13th Gen Intel(R) Core(TM) i7-13700K
+RAM: 16.52GiB free out of 31.7GiB, 47% used
+OS/Runtime: Windows 11, Build 26300
+Code pages: ANSI=932, OEM=932
+
+Screens:
+Generic PnP Monitor on NVIDIA GeForce RTX 3080: 2560x1440@32 120Hz
+――――――――――――――――――――――――――――――――――――――――――――――――――
+
+EXE file name: W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\..\vpatch.exe
+(JSON) Resolving versions.js... 
+ + W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/base_tsa/versions.js
+Hashing executable... failed!
+File size lookup... failed!
+Game directory: W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\
+Plug-in directory: W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\bin\
+
+Initializing plug-ins...
+(JSON) Resolving dictdefs.js... not found
+(JSON) Resolving dicttrans.js... not found
+(JSON) Resolving stringdefs.js... 
+ + W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/base_tsa/stringdefs.js
+  + W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/script_latin/stringdefs.js
+    + W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/thpatch/lang_en/stringdefs.js
+(JSON) Resolving stringlocs.js... not found
+(Font) Loading Aroania.ttf (426296 bytes)...
+(Font) Loading Cirno.ttf (28952 bytes)...
+(Font) Loading THBiolinum.otf (557212 bytes)...
+[Plugin] act_nut_lib.dll: not a plugin
+[Plugin] bmpfont_create_gdi.dll: not a plugin
+[Plugin] bmpfont_create_gdiplus.dll: not a plugin
+[Plugin] jansson.dll: not a plugin
+[Plugin] libcrypto-1_1.dll: not a plugin
+[Plugin] libcurl.dll: not a plugin
+[Plugin] libpng16.dll: not a plugin
+[Plugin] libssl-1_1.dll: not a plugin
+[Plugin] Microsoft.Bcl.AsyncInterfaces.dll: not a plugin
+[Plugin] Microsoft.WindowsAPICodePack.dll: not a plugin
+[Plugin] Microsoft.WindowsAPICodePack.Shell.dll: not a plugin
+[Plugin] Microsoft.WindowsAPICodePack.ShellExtensions.dll: not a plugin
+[Plugin] Microsoft.Xaml.Behaviors.dll: not a plugin
+[Plugin] steam_api.dll: not a plugin
+[Plugin] System.Buffers.dll: not a plugin
+[Plugin] System.Memory.dll: not a plugin
+[Plugin] System.Numerics.Vectors.dll: not a plugin
+[Plugin] System.Runtime.CompilerServices.Unsafe.dll: not a plugin
+[Plugin] System.Text.Encodings.Web.dll: not a plugin
+[Plugin] System.Text.Json.dll: not a plugin
+[Plugin] System.Threading.Tasks.Extensions.dll: not a plugin
+[Plugin] System.ValueTuple.dll: not a plugin
+[Plugin] thcrap.dll: not a plugin
+[Plugin] thcrap_i18n.dll: not a plugin
+[Plugin] thcrap_tasofro.dll: not used for this game
+[Plugin] thcrap_tsa.dll: not used for this game
+[Plugin] thcrap_update.dll: not a plugin
+[Plugin] win32_utf8.dll: not a plugin
+[Plugin] Xceed.Wpf.AvalonDock.dll: not a plugin
+[Plugin] Xceed.Wpf.AvalonDock.Themes.Aero.dll: not a plugin
+[Plugin] Xceed.Wpf.AvalonDock.Themes.Metro.dll: not a plugin
+[Plugin] Xceed.Wpf.AvalonDock.Themes.VS2010.dll: not a plugin
+[Plugin] Xceed.Wpf.Toolkit.dll: not a plugin
+[Plugin] zlib-ng.dll: not a plugin
+Applying thcrap detours to W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\..\vpatch.exe...
+Detouring DLL functions (kernel32.dll)...
+( 1/41) CreateProcessA... not found
+( 2/41) CopyFileA... not found
+( 3/41) CreateFileMappingA... not found
+( 4/41) MultiByteToWideChar... OK
+( 5/41) CopyFileExA... not found
+( 6/41) GetPrivateProfileIntA... not found
+( 7/41) CreateDirectoryA... not found
+( 8/41) CreateFileA... OK
+( 9/41) DeleteFileA... not found
+(10/41) FindFirstFileA... OK
+(11/41) FindNextFileA... not found
+(12/41) FormatMessageA... not found
+(13/41) WideCharToMultiByte... OK
+(14/41) GetCurrentDirectoryA... not found
+(15/41) CreateRemoteThread... not found
+(16/41) GetFileAttributesA... not found
+(17/41) GetEnvironmentVariableA... not found
+(18/41) GetFileAttributesExA... not found
+(19/41) GetTempPathA... not found
+(20/41) GetFullPathNameA... not found
+(21/41) GetCommandLineA... OK
+(22/41) GetModuleFileNameA... OK
+(23/41) GetModuleHandleExA... not found
+(24/41) GetPrivateProfileStringA... not found
+(25/41) CreateProcessW... not found
+(26/41) GetStartupInfoA... OK
+(27/41) SetEnvironmentVariableA... not found
+(28/41) GetTempFileNameA... not found
+(29/41) MoveFileA... not found
+(30/41) IsDBCSLeadByte... not found
+(31/41) LoadLibraryA... OK
+(32/41) MoveFileExA... not found
+(33/41) MoveFileWithProgressA... not found
+(34/41) OpenFileMappingA... not found
+(35/41) ReadFile... not found
+(36/41) RemoveDirectoryA... not found
+(37/41) SetCurrentDirectoryA... OK
+(38/41) WriteFile... OK
+(39/41) WritePrivateProfileStringA... not found
+(40/41) ExitProcess... OK
+(41/41) LoadLibraryW... not found
+Detouring DLL functions (user32.dll)...
+( 1/24) CallWindowProcA... not found
+( 2/24) CharLowerA... not found
+( 3/24) DefWindowProcA... not found
+( 4/24) InsertMenuItemA... not found
+( 5/24) CreateWindowExA... not found
+( 6/24) CharNextA... not found
+( 7/24) CreateDialogParamA... not found
+( 8/24) DialogBoxParamA... not found
+( 9/24) DrawTextA... not found
+(10/24) GetClassInfoA... not found
+(11/24) GetClassInfoExA... not found
+(12/24) GetWindowLongA... not found
+(13/24) SetWindowLongA... not found
+(14/24) GetWindowLongPtrA... not found
+(15/24) LoadStringA... not found
+(16/24) RegisterClassExA... not found
+(17/24) MessageBoxA... OK
+(18/24) RegisterClassA... not found
+(19/24) SetDlgItemTextA... not found
+(20/24) SetMenuItemInfoA... not found
+(21/24) SetWindowLongPtrA... not found
+(22/24) SetWindowTextA... not found
+(23/24) TabbedTextOutA... not found
+(24/24) UnregisterClassA... not found
+Detouring DLL functions (shlwapi.dll)...
+( 1/10) PathMatchSpecA... not found
+( 2/10) PathFileExistsA... not found
+( 3/10) PathFindFileNameA... not found
+( 4/10) PathAddBackslashA... not found
+( 5/10) PathRemoveFileSpecA... OK
+( 6/10) PathIsDirectoryA... not found
+( 7/10) PathCanonicalizeA... not found
+( 8/10) PathIsRelativeA... not found
+( 9/10) PathCombineA... not found
+(10/10) PathAppendA... not found
+---------------------------
+Complete run configuration:
+---------------------------
+  runcfg fn: 'W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\config\thpatch-en.js'
+  thcrap dir: 'W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\thcrap\'
+  game id: '(null)'
+  build id: ''
+  game title: '(null)'
+  command line: '(null)'
+  update URL: '(null)'
+  latest:
+  dat_dump: '(null)'
+  patched_files_dump: '(null)'
+---------------------------
+Patch stack:
+---------------------------
+Patches in the stack: base_tsa, script_latin, western_name_order, lang_en
+
+[1] base_tsa:
+  archive: W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/base_tsa/
+  title: Basic support for Team Shanghai Alice games
+  update: true
+  ignore: ''
+  servers: 'https://mirrors.thpatch.net/nmlgc/base_tsa/'
+[2] script_latin:
+  archive: W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/script_latin/
+  title: Shared data for languages using Latin script
+  update: true
+  ignore: ''
+  servers: 'https://mirrors.thpatch.net/nmlgc/script_latin/'
+[3] western_name_order:
+  archive: W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/western_name_order/
+  title: Western name order
+  update: true
+  ignore: ''
+  servers: 'https://mirrors.thpatch.net/nmlgc/western_name_order/'
+[4] lang_en:
+  archive: W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/thpatch/lang_en/
+  title: English language pack
+  update: true
+  ignore: ''
+  servers: 'https://srv.thpatch.net/lang_en/'
+---------------------------
+Run configuration JSON:
+---------------------------
+{
+  "console": false,
+  "dat_dump": false,
+  "patches": [
+    {
+      "archive": "repos/nmlgc/base_tsa/"
+    },
+    {
+      "archive": "repos/nmlgc/script_latin/"
+    },
+    {
+      "archive": "repos/nmlgc/western_name_order/"
+    },
+    {
+      "archive": "repos/thpatch/lang_en/"
+    }
+  ],
+  "runcfg_fn": [
+    "W:\\Games\\Touhou Project\\Touhou 6 - The Embodiment of Scarlet Devil\\thcrap\\config\\thpatch-en.js"
+  ],
+  "loader_pid": 9528
+}
+---------------------------
+---------------------------
+Initialization completed in 0.101328 seconds
+---------------------------
+Applying thcrap detours to W:\Games\Touhou Project\Touhou 6 - The Embodiment of Scarlet Devil\vpatch_th06_unicode.dll...
+Detouring DLL functions (kernel32.dll)...
+( 1/41) CreateProcessA... not found
+( 2/41) CopyFileA... not found
+( 3/41) CreateFileMappingA... not found
+( 4/41) MultiByteToWideChar... OK
+( 5/41) CopyFileExA... not found
+( 6/41) GetPrivateProfileIntA... OK
+( 7/41) CreateDirectoryA... not found
+( 8/41) CreateFileA... not found
+( 9/41) DeleteFileA... not found
+(10/41) FindFirstFileA... not found
+(11/41) FindNextFileA... not found
+(12/41) FormatMessageA... not found
+(13/41) WideCharToMultiByte... OK
+(14/41) GetCurrentDirectoryA... not found
+(15/41) CreateRemoteThread... OK
+(16/41) GetFileAttributesA... not found
+(17/41) GetEnvironmentVariableA... not found
+(18/41) GetFileAttributesExA... not found
+(19/41) GetTempPathA... not found
+(20/41) GetFullPathNameA... not found
+(21/41) GetCommandLineA... OK
+(22/41) GetModuleFileNameA... OK
+(23/41) GetModuleHandleExA... not found
+(24/41) GetPrivateProfileStringA... not found
+(25/41) CreateProcessW... OK
+(26/41) GetStartupInfoA... OK
+(27/41) SetEnvironmentVariableA... not found
+(28/41) GetTempFileNameA... not found
+(29/41) MoveFileA... not found
+(30/41) IsDBCSLeadByte... not found
+(31/41) LoadLibraryA... OK
+(32/41) MoveFileExA... not found
+(33/41) MoveFileWithProgressA... not found
+(34/41) OpenFileMappingA... not found
+(35/41) ReadFile... not found
+(36/41) RemoveDirectoryA... not found
+(37/41) SetCurrentDirectoryA... not found
+(38/41) WriteFile... OK
+(39/41) WritePrivateProfileStringA... not found
+(40/41) ExitProcess... OK
+(41/41) LoadLibraryW... not found
+Detouring DLL functions (user32.dll)...
+( 1/24) CallWindowProcA... not found
+( 2/24) CharLowerA... not found
+( 3/24) DefWindowProcA... not found
+( 4/24) InsertMenuItemA... not found
+( 5/24) CreateWindowExA... not found
+( 6/24) CharNextA... not found
+( 7/24) CreateDialogParamA... not found
+( 8/24) DialogBoxParamA... not found
+( 9/24) DrawTextA... not found
+(10/24) GetClassInfoA... not found
+(11/24) GetClassInfoExA... not found
+(12/24) GetWindowLongA... not found
+(13/24) SetWindowLongA... OK
+(14/24) GetWindowLongPtrA... not found
+(15/24) LoadStringA... not found
+(16/24) RegisterClassExA... not found
+(17/24) MessageBoxA... OK
+(18/24) RegisterClassA... not found
+(19/24) SetDlgItemTextA... not found
+(20/24) SetMenuItemInfoA... not found
+(21/24) SetWindowLongPtrA... not found
+(22/24) SetWindowTextA... not found
+(23/24) TabbedTextOutA... not found
+(24/24) UnregisterClassA... not found
+Detouring DLL functions (shlwapi.dll)...
+( 1/10) PathMatchSpecA... not found
+( 2/10) PathFileExistsA... not found
+( 3/10) PathFindFileNameA... not found
+( 4/10) PathAddBackslashA... OK
+( 5/10) PathRemoveFileSpecA... OK
+( 6/10) PathIsDirectoryA... not found
+( 7/10) PathCanonicalizeA... not found
+( 8/10) PathIsRelativeA... not found
+( 9/10) PathCombineA... not found
+(10/10) PathAppendA... not found
+Detouring DLL functions (kernel32.dll)...
+( 1/41) CreateProcessA... not found
+( 2/41) CopyFileA... not found
+( 3/41) CreateFileMappingA... not found
+( 4/41) MultiByteToWideChar... not found
+( 5/41) CopyFileExA... not found
+( 6/41) GetPrivateProfileIntA... not found
+( 7/41) CreateDirectoryA... not found
+( 8/41) CreateFileA... not found
+( 9/41) DeleteFileA... not found
+(10/41) FindFirstFileA... not found
+(11/41) FindNextFileA... not found
+(12/41) FormatMessageA... not found
+(13/41) WideCharToMultiByte... not found
+(14/41) GetCurrentDirectoryA... not found
+(15/41) CreateRemoteThread... not found
+(16/41) GetFileAttributesA... not found
+(17/41) GetEnvironmentVariableA... not found
+(18/41) GetFileAttributesExA... not found
+(19/41) GetTempPathA... not found
+(20/41) GetFullPathNameA... not found
+(21/41) GetCommandLineA... not found
+(22/41) GetModuleFileNameA... not found
+(23/41) GetModuleHandleExA... not found
+(24/41) GetPrivateProfileStringA... not found
+(25/41) CreateProcessW... not found
+(26/41) GetStartupInfoA... not found
+(27/41) SetEnvironmentVariableA... not found
+(28/41) GetTempFileNameA... not found
+(29/41) MoveFileA... not found
+(30/41) IsDBCSLeadByte... not found
+(31/41) LoadLibraryA... not found
+(32/41) MoveFileExA... not found
+(33/41) MoveFileWithProgressA... not found
+(34/41) OpenFileMappingA... not found
+(35/41) ReadFile... not found
+(36/41) RemoveDirectoryA... not found
+(37/41) SetCurrentDirectoryA... not found
+(38/41) WriteFile... not found
+(39/41) WritePrivateProfileStringA... not found
+(40/41) ExitProcess... not found
+(41/41) LoadLibraryW... not found
+Detouring DLL functions (shlwapi.dll)...
+( 1/10) PathMatchSpecA... not found
+( 2/10) PathFileExistsA... not found
+( 3/10) PathFindFileNameA... not found
+( 4/10) PathAddBackslashA... not found
+( 5/10) PathRemoveFileSpecA... not found
+( 6/10) PathIsDirectoryA... not found
+( 7/10) PathCanonicalizeA... not found
+( 8/10) PathIsRelativeA... not found
+( 9/10) PathCombineA... not found
+(10/10) PathAppendA... not found
+(JSON) Resolving versions.js... 
+ + W:/Games/Touhou Project/Touhou 6 - The Embodiment of Scarlet Devil/thcrap/repos/nmlgc/base_tsa/versions.js
+Shutting down repatch watcher thread.
+Statistics:
+----
+• Total number of file changes parsed: 0
+----
+Removing plug-ins...
